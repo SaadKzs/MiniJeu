@@ -248,12 +248,11 @@ class SaveService {
   - Mode créatif pour peindre, placer des objets et choisir l’ambiance de chaque monde. 
   - Sans publicité intrusive, achat unique optionnel avec contrôle parental. 
 
-## Plan de développement (Sprint unique sur 1 journée)
-- **Heure 0–1** : installer l’environnement Flutter + Flame, créer le squelette du projet (routing, thème UI enfant, services audio/sauvegarde vides), intégrer un écran d’accueil minimal.
-- **Heure 1–2** : mettre en place la carte du monde statique, les modèles de progression (fragments, badges), le bus d’événements et la sauvegarde locale fonctionnelle.
-- **Heure 2–4** : développer les mini-jeux 4–6 ans (peinture libre, tri formes/couleurs, pairs mémoire 2×3) avec feedbacks visuels/sonores, connectés au système de fragments.
-- **Heure 4–6** : développer les mini-jeux 7–9 ans (puzzle tangram light, chemins logiques 6×6, rythme couleurs type Simon), calibrer la difficulté dynamique v1 (tailles de grille, vitesse séquence).
-- **Heure 6–8** : développer les mini-jeux 10–12 ans (tri avancé multi-attributs, mélange de couleurs, puzzle coulissant 3×3/4×4) et ajuster le système de badges (Bronze/Argent/Or) pour chaque.
-- **Heure 8–9** : implémenter le mode créatif minimal (peinture décor, placement simple de stickers), activer les overlays de transitions et les paramètres de contrôle parental basiques pour l’achat unique.
-- **Heure 9–10** : optimisation rapide (atlas sprites, limites particules, test redimensionnement PC/Mac + tablettes), passage sur typographies/icônes finales, vérification accessibilité (touch + souris).
-- **Heure 10–12** : QA ciblée (run sur Windows/macOS dans l’émulateur/simulateur, build APK/IPA de test), correction des crashs, rédaction finale des fiches store et check PEGI 3.
+## Plan de développement (itératif 10–12 semaines)
+1. **Semaine 1–2** : setup Flutter + Flame, navigation, thème UI enfant, système de sauvegarde local. 
+2. **Semaine 3–4** : implémentation mini-jeux 4–6 ans + progression fragments + carte monde basique. 
+3. **Semaine 5–6** : mini-jeux 7–9 ans, badges, difficulté dynamique v1, audio. 
+4. **Semaine 7–8** : mini-jeux 10–12 ans, optimisation performances, atlas sprites, QA multi-résolution. 
+5. **Semaine 9** : mode créatif (peinture + placement objets). 
+6. **Semaine 10** : polissage UX, contrôle parental, localisation EN/FR. 
+7. **Semaine 11–12** : bêta interne Windows/macOS, builds mobiles, corrections, soumission stores.
